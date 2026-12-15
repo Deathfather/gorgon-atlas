@@ -54,7 +54,7 @@ Machine-readable original URLs, dimensions, uploaders, and timestamps are preser
 
 The additional 64 sheets, including the Statehelm and Vidaria maps, are credited in MAP-CREDITS.md. All artwork remains with its respective owners. This release does not confer redistribution rights. World map alignment was cross-checked against [Gorgon Codex](https://www.gorgoncodex.com/map), which also uses the Elder Game feed.
 
-Version 0.4.2 covers annotations on 21 sheets at display time. It hides the original players' "You" indicators on 19 War Cache sheets and three tentative notes on Gazluk Keep. On the Fae Realm sheet, the overlay reads "Elemental" in place of two conflicting labels. Verified images stay on the player’s computer. The release ZIP contains no community map images.
+Version 0.4.3 covers annotations on 21 sheets at display time. It hides the original players' "You" indicators on 19 War Cache sheets and three tentative notes on Gazluk Keep. On the Fae Realm sheet, the overlay reads "Elemental" in place of two conflicting labels. Verified images stay on the player’s computer. The release ZIP contains no community map images.
 
 The new search guides interpret community map features, wiki directions and official quest data. Their boundaries are approximate. Sources include [Elven Judgement](https://wiki.projectgorgon.com/wiki/Elven_Judgement), [Horse Thieves](https://wiki.projectgorgon.com/wiki/Horse_Thieves) and [Invasion of the World Bosses](https://wiki.projectgorgon.com/wiki/Invasion_of_the_World_Bosses).
 

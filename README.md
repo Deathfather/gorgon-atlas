@@ -2,12 +2,16 @@
 
 Gorgon Atlas is a Windows x64 companion map for Project: Gorgon. Search across 79 areas, follow dungeon exits, or switch to a minimap while you travel. Your notes, favorites and personal markers stay on your computer.
 
-**[Download Gorgon Atlas v0.4.2](https://github.com/Deathfather/gorgon-atlas/releases/download/v0.4.2/GorgonAtlas-v0.4.2.zip)** · [Release notes](RELEASE_NOTES_v0.4.2.md) · [SHA-256](SHA256SUMS.txt) · [Website](https://deathfather.github.io/gorgon-atlas/)
+**[Download Gorgon Atlas v0.4.3](https://github.com/Deathfather/gorgon-atlas/releases/download/v0.4.3/GorgonAtlas-v0.4.3.zip)** · [Release notes](RELEASE_NOTES_v0.4.3.md) · [SHA-256](SHA256SUMS.txt) · [Website](https://deathfather.github.io/gorgon-atlas/)
+
+## New in v0.4.3
+
+Press **F11** to go fullscreen or **Esc** to return. Use **On top** to keep the atlas above your game. Maps now open in the background. Switch on **Estimated pins** to see coordinates for saved world map pins, including older ones.
 
 ## Get started
 
 1. Close any older copy. Extract the entire ZIP to a new folder and run **GorgonAtlas.exe**. Keep the Data folder and runtime files beside the app.
-2. In Serbule, choose **Download 77 maps**. This downloads about 50 MB directly from the Project: Gorgon Wiki. The app verifies the files and caches them on your PC. The directory works before setup, and downloaded maps work offline.
+2. Choose **Download 77 maps** if prompted. Existing maps, pins and notes carry over. This downloads about 50 MB directly from the Project: Gorgon Wiki. The app verifies the files and caches them on your PC. The directory works before setup, and downloaded maps work offline.
 3. Press **Ctrl+F**, search for **Wild Pig** and choose **Eltibule**. A teal outline suggests where to look south of the keep. Press **Esc** to dismiss it.
 
 ![Wild Pig search area in Eltibule](assets/search-area.png)
