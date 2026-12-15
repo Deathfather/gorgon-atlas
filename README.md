@@ -11,14 +11,14 @@ Press **F11** to go fullscreen or **Esc** to return. Use **On top** to keep the 
 ## Get started
 
 1. Close any older copy. Extract the entire ZIP to a new folder and run **GorgonAtlas.exe**. Keep the Data folder and runtime files beside the app.
-2. Choose **Download 77 maps** if prompted. Existing maps, pins and notes carry over. This downloads about 50 MB directly from the Project: Gorgon Wiki. The app verifies the files and caches them on your PC. The directory works before setup, and downloaded maps work offline.
-3. Press **Ctrl+F**, search for **Wild Pig** and choose **Eltibule**. A teal outline suggests where to look south of the keep. Press **Esc** to dismiss it.
+2. If prompted, choose **Download 77 maps**. The atlas saves about 50 MB from the Project: Gorgon Wiki for offline use. Your existing maps, pins and notes carry over.
+3. Press **Ctrl+F** to search all areas. Choose a result to open its map or floor.
 
-![Wild Pig search area in Eltibule](assets/search-area.png)
+![Gorgon Atlas with a suggested creature search area outlined in teal](assets/search-area.png)
 
 ## Travel and controls
 
-- Click **Path to Eltibule** on the Serbule map. Use **Alt+Left** to go back.
+- Click a linked exit to open its map. Press **Alt+Left** to go back.
 - Press **F8** with the atlas focused to toggle the minimap.
 - Use **Ctrl+Shift+G** or the taskbar to restore the window. Use **Ctrl+Shift+M** or the orange tab to unlock click-through.
 - Ctrl+click to add a personal marker. Zoom with the mouse wheel and drag to pan.
