@@ -1,31 +1,28 @@
 # Gorgon Atlas
 
-Gorgon Atlas is a searchable, always-on-top Windows companion map for **Project: Gorgon**.
+Gorgon Atlas is a Windows x64 companion map for Project: Gorgon. Search across 79 areas, follow dungeon exits, or switch to a minimap while you travel. Your notes, favorites and personal markers stay on your computer.
 
-It covers enemies, bosses, friendly NPCs, landmarks, portals, dungeons, favorites, private notes, personal markers, and simple waypoint routes. It does not attach to the game, read memory, intercept traffic, automate input, or modify the client.
+**[Download Gorgon Atlas v0.4.2](https://github.com/Deathfather/gorgon-atlas/releases/download/v0.4.2/GorgonAtlas-v0.4.2.zip)** · [Release notes](RELEASE_NOTES_v0.4.2.md) · [SHA-256](SHA256SUMS.txt) · [Website](https://deathfather.github.io/gorgon-atlas/)
 
-## Download
+## Get started
 
-Download the latest compiled player build from [GitHub Releases](https://github.com/Deathfather/gorgon-atlas/releases/latest).
+1. Close any older copy. Extract the entire ZIP to a new folder and run **GorgonAtlas.exe**. Keep the Data folder and runtime files beside the app.
+2. In Serbule, choose **Download 77 maps**. This downloads about 50 MB directly from the Project: Gorgon Wiki. The app verifies the files and caches them on your PC. The directory works before setup, and downloaded maps work offline.
+3. Press **Ctrl+F**, search for **Wild Pig** and choose **Eltibule**. A teal outline suggests where to look south of the keep. Press **Esc** to dismiss it.
 
-1. Download `GorgonAtlas-v0.3.4.zip`.
-2. Extract the entire folder.
-3. Run `GorgonAtlas.exe`.
+![Wild Pig search area in Eltibule](assets/search-area.png)
 
-Keep the bundled `Data` and `Assets` folders beside the executable.
+## Travel and controls
 
-## Website
+- Click **Path to Eltibule** on the Serbule map. Use **Alt+Left** to go back.
+- Press **F8** with the atlas focused to toggle the minimap.
+- Use **Ctrl+Shift+G** or the taskbar to restore the window. Use **Ctrl+Shift+M** or the orange tab to unlock click-through.
+- Ctrl+click to add a personal marker. Zoom with the mouse wheel and drag to pan.
 
-Visit the [Gorgon Atlas project page](https://deathfather.github.io/gorgon-atlas/) for screenshots, feature details, installation help, and accuracy notes.
+## Reading the map
 
-## Data accuracy
+The December 14, 2026 catalog has 1,947 listings, including 1,361 creature and area combinations. Teal ovals are suggestions based on locations, landmarks and quests. Gold rings point to labels on the artwork. Neither indicates a measured spawn point. The 218 projected NPC or landmark positions are optional and appear as hollow dots when **Estimated pins** is enabled.
 
-Friendly NPC and landmark coordinates come from Elder Game's public third-party data. Enemy spawn coordinates are not present in that feed, so enemy and boss entries use written location records from the Project: Gorgon Wiki. Approximate and area-wide enemy pins are labeled accordingly.
+The app is unsigned. Windows may display a publisher warning. Check the download against the published SHA-256 checksum. The overlay runs independently of the game and does not read game memory or automate gameplay.
 
-The current build provides 81 selectable areas, 311 positioned NPCs, 279 unique official map markers, and 1,347 public enemy-location records. Its area catalog combines the Wiki's public Zone and Dungeon categories with official area and NPC names, so peaceful locations are not omitted merely because they have no enemies.
-
-## Distribution
-
-This repository contains the public website and player documentation. The application download is provided as a compiled GitHub Release.
-
-Gorgon Atlas is an independent fan-made reference tool. It is not affiliated with or endorsed by Elder Game, LLC. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for attribution.
+This repository hosts the website and player documentation. Compiled downloads are under [Releases](https://github.com/Deathfather/gorgon-atlas/releases). Gorgon Atlas is independent and unaffiliated with Elder Game, LLC. See [third-party notices](THIRD_PARTY_NOTICES.md) and [map credits](MAP-CREDITS.md).

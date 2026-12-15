@@ -10,7 +10,7 @@
   <meta property="og:description" content="Find enemies, bosses, NPCs, landmarks, and dungeons without leaving the game.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://deathfather.github.io/gorgon-atlas/">
-  <meta property="og:image" content="https://deathfather.github.io/gorgon-atlas/assets/app-preview.webp">
+  <meta property="og:image" content="https://deathfather.github.io/gorgon-atlas/assets/search-area.png">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -36,7 +36,7 @@
         <h1>Spend less time searching.<br><span>Spend more time exploring.</span></h1>
         <p class="lede">A searchable, always-on-top Windows atlas for enemies, bosses, NPCs, landmarks, portals, dungeons, notes, and routes.</p>
         <div class="hero-actions">
-          <a class="button primary" href="https://github.com/Deathfather/gorgon-atlas/releases/latest/download/GorgonAtlas-v0.3.4.zip">Download v0.3.4</a>
+          <a class="button primary" href="https://github.com/Deathfather/gorgon-atlas/releases/download/v0.4.2/GorgonAtlas-v0.4.2.zip">Download v0.4.2</a>
           <a class="button secondary" href="https://github.com/Deathfather/gorgon-atlas/releases/latest">View release</a>
         </div>
         <p class="download-note">Windows 10/11 · x64 · No installer · No administrator access</p>
@@ -47,27 +47,27 @@
     </section>
 
     <section class="stats" aria-label="Atlas coverage">
-      <div><strong>81</strong><span>selectable areas</span></div>
-      <div><strong>1,347</strong><span>enemy location records</span></div>
-      <div><strong>311</strong><span>positioned NPCs</span></div>
-      <div><strong>279</strong><span>official map markers</span></div>
+      <div><strong>79</strong><span>selectable areas</span></div>
+      <div><strong>1,947</strong><span>searchable listings</span></div>
+      <div><strong>907</strong><span>creature search guides</span></div>
+      <div><strong>77</strong><span>map sheets</span></div>
     </section>
 
     <section class="preview" aria-labelledby="preview-title">
       <div class="section-heading">
-        <p class="eyebrow">Built for a second screen—or no second screen</p>
-        <h2 id="preview-title">Your atlas stays where you need it.</h2>
-        <p>Resize it, adjust opacity, or turn on click-through while you play.</p>
+        <p class="eyebrow">Search every area with Ctrl+F</p>
+        <h2 id="preview-title">Where can I find Wild Pigs?</h2>
+        <p>Choose Eltibule to see a suggested search area south of the keep. Press Esc to clear the outline.</p>
       </div>
       <figure class="app-frame">
-        <img src="assets/app-preview.webp" alt="Gorgon Atlas showing the Serbule map, searchable markers, filters, and enemy details" width="1600" height="994">
+        <img src="assets/search-area.png" alt="A teal search area for Wild Pig south of Eltibule Keep" width="1320" height="820">
       </figure>
     </section>
 
     <section id="features" class="features" aria-labelledby="features-title">
       <div class="section-heading">
         <p class="eyebrow">Everything in reach</p>
-        <h2 id="features-title">Useful during play, not in the way.</h2>
+        <h2 id="features-title">Keep the map beside your game.</h2>
       </div>
       <div class="feature-grid">
         <article>
@@ -77,8 +77,8 @@
         </article>
         <article>
           <span class="feature-number">02</span>
-          <h3>Cover more than overworld zones</h3>
-          <p>Browse every current public Wiki zone and dungeon page, including peaceful caves with no enemy records.</p>
+          <h3>Travel between maps</h3>
+          <p>Click a travel label to open its destination. Choose dungeon floors and War Cache layouts, or use Alt+Left to go back.</p>
         </article>
         <article>
           <span class="feature-number">03</span>
@@ -88,23 +88,25 @@
         <article>
           <span class="feature-number">04</span>
           <h3>Control the window</h3>
-          <p>Pan, zoom, resize, change opacity, stay on top, or use click-through. The separate unlock tab keeps you from getting stuck.</p>
+          <p>Press F8 to hide the side panels. Minimize to the taskbar or use click-through while playing.</p>
         </article>
       </div>
     </section>
 
     <section id="install" class="install" aria-labelledby="install-title">
       <div class="section-heading">
-        <p class="eyebrow">Ready in a minute</p>
+        <p class="eyebrow">Windows x64</p>
         <h2 id="install-title">Download. Unzip. Explore.</h2>
       </div>
       <ol class="steps">
         <li><span>1</span><div><h3>Download the ZIP</h3><p>Get the latest Windows build from GitHub Releases.</p></div></li>
-        <li><span>2</span><div><h3>Extract the whole folder</h3><p>Keep the Data and Assets folders next to GorgonAtlas.exe.</p></div></li>
-        <li><span>3</span><div><h3>Open GorgonAtlas.exe</h3><p>Use Project: Gorgon in windowed or borderless-windowed mode for the smoothest experience.</p></div></li>
+        <li><span>2</span><div><h3>Extract the whole folder</h3><p>Keep the Data folder and runtime files next to GorgonAtlas.exe.</p></div></li>
+        <li><span>3</span><div><h3>Open GorgonAtlas.exe</h3><p>In Serbule, choose <strong>Download 77 maps</strong>. The app verifies and saves about 50 MB from the wiki for offline use.</p></div></li>
       </ol>
       <div class="shortcut-row">
-        <span><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd> show / hide</span>
+        <span><kbd>Ctrl</kbd> + <kbd>F</kbd> search all areas</span>
+        <span><kbd>F8</kbd> minimap</span>
+        <span><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd> minimize / restore</span>
         <span><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>M</kbd> click-through</span>
         <span><kbd>Ctrl</kbd> + click map to add a marker</span>
       </div>
@@ -112,12 +114,12 @@
 
     <section id="accuracy" class="accuracy" aria-labelledby="accuracy-title">
       <div>
-        <p class="eyebrow">Honest about the data</p>
-        <h2 id="accuracy-title">Exact when published. Clearly approximate when not.</h2>
+        <p class="eyebrow">Location sources</p>
+        <h2 id="accuracy-title">How to read the map.</h2>
       </div>
       <div class="accuracy-copy">
-        <p>Friendly NPC and landmark coordinates come from Elder Game’s public third-party data. The official feed does not publish enemy spawn coordinates.</p>
-        <p>Enemy and boss entries use the Project: Gorgon Wiki’s written creature-location records. Those pins are labeled <strong>Approximate</strong> or <strong>Area-wide</strong>, and the original location wording remains visible in the details panel.</p>
+        <p>NPC and landmark coordinates come from Elder Game’s v492 data. Select <strong>Estimated pins</strong> to include projected positions, shown as hollow dots.</p>
+        <p>Dashed teal ovals suggest where to search using wiki directions and game quests. Gold rings highlight labels on the map. Creature spawn points can vary.</p>
       </div>
     </section>
 
@@ -133,7 +135,7 @@
         </details>
         <details>
           <summary>What if Windows warns about the app?</summary>
-          <p>The personal build is not code-signed, so Windows may show an unknown-publisher warning. It does not require administrator rights.</p>
+          <p>The build is unsigned, so Windows may show a publisher warning. You can compare your ZIP with the <a href="SHA256SUMS.txt">published checksum</a>.</p>
         </details>
         <details>
           <summary>What if I cannot click the overlay?</summary>
@@ -152,7 +154,7 @@
         <h2>Ready to map your next run?</h2>
         <p>The download is a compiled Windows package.</p>
       </div>
-      <a class="button primary" href="https://github.com/Deathfather/gorgon-atlas/releases/latest/download/GorgonAtlas-v0.3.4.zip">Download Gorgon Atlas</a>
+      <a class="button primary" href="https://github.com/Deathfather/gorgon-atlas/releases/download/v0.4.2/GorgonAtlas-v0.4.2.zip">Download Gorgon Atlas</a>
     </section>
   </main>
 
@@ -161,6 +163,7 @@
     <div>
       <a href="https://github.com/Deathfather/gorgon-atlas">GitHub</a>
       <a href="THIRD_PARTY_NOTICES.md">Attribution</a>
+      <a href="MAP-CREDITS.md">Map credits</a>
       <a href="LICENSE">MIT License</a>
     </div>
   </footer>
