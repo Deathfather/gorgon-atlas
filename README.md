@@ -1,12 +1,12 @@
 # Gorgon Atlas
 
-Gorgon Atlas is a Windows x64 companion map for Project: Gorgon. Search across 79 areas, follow dungeon exits, or switch to a minimap while you travel. Your notes, favorites and personal markers stay on your computer.
+Gorgon Atlas is a free Windows map overlay for Project: Gorgon. Search 79 areas for an NPC, creature, or dungeon entrance. You can save notes and pins on your PC and use the map offline.
 
 **[Download Gorgon Atlas v0.4.3](https://github.com/Deathfather/gorgon-atlas/releases/download/v0.4.3/GorgonAtlas-v0.4.3.zip)** · [Release notes](RELEASE_NOTES_v0.4.3.md) · [SHA-256](SHA256SUMS.txt) · [Website](https://deathfather.github.io/gorgon-atlas/)
 
 ## New in v0.4.3
 
-Press **F11** to go fullscreen or **Esc** to return. Use **On top** to keep the atlas above your game. Maps now open in the background. Switch on **Estimated pins** to see coordinates for saved world map pins, including older ones.
+Press **F11** for fullscreen and **Esc** to return. Check **Always on top** to keep the atlas visible while you play. Maps now open in the background. Switch on **Estimated pins** to see coordinates for saved world map pins, including older ones.
 
 ## Get started
 

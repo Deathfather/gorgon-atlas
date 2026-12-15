@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gorgon Atlas — Project: Gorgon Companion Map</title>
-  <meta name="description" content="A searchable, always-on-top Project: Gorgon companion map with enemy locations, NPCs, landmarks, notes, filters, and dungeon coverage.">
-  <meta name="theme-color" content="#0c151d">
+  <title>Gorgon Atlas | Map overlay for Project: Gorgon</title>
+  <meta name="description" content="Free Windows map overlay for Project: Gorgon. Look up NPCs and creatures, switch dungeon floors, and save your own pins and notes.">
+  <meta name="theme-color" content="#0d151b">
   <meta property="og:title" content="Gorgon Atlas">
-  <meta property="og:description" content="Find enemies, bosses, NPCs, landmarks, and dungeons without leaving the game.">
+  <meta property="og:description" content="A free Windows map overlay for Project: Gorgon. Search across 79 areas or keep a small map open while you play.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://deathfather.github.io/gorgon-atlas/">
   <meta property="og:image" content="https://deathfather.github.io/gorgon-atlas/assets/search-area.png">
@@ -16,169 +16,99 @@
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="Gorgon Atlas home">
-      <img src="assets/icon.png" alt="" width="42" height="42">
-      <span>Gorgon Atlas</span>
-    </a>
+    <a class="brand" href="#top"><img src="assets/icon.png" alt="" width="40" height="40">Gorgon Atlas</a>
     <nav aria-label="Main navigation">
-      <a href="#features">Features</a>
-      <a href="#install">Install</a>
-      <a href="#accuracy">Accuracy</a>
-      <a href="https://github.com/Deathfather/gorgon-atlas/releases">Releases</a>
+      <a href="#install">Setup</a>
+      <a href="#features">Controls</a>
+      <a href="#accuracy">Map key</a>
+      <a href="https://github.com/Deathfather/gorgon-atlas">GitHub</a>
     </nav>
   </header>
-
   <main id="top">
-    <section class="hero">
-      <div class="hero-glow" aria-hidden="true"></div>
-      <div class="hero-copy">
-        <p class="eyebrow">A map companion for Project: Gorgon</p>
-        <h1>Spend less time searching.<br><span>Spend more time exploring.</span></h1>
-        <p class="lede">A searchable, always-on-top Windows atlas for enemies, bosses, NPCs, landmarks, portals, dungeons, notes, and routes.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="https://github.com/Deathfather/gorgon-atlas/releases/download/v0.4.3/GorgonAtlas-v0.4.3.zip">Download v0.4.3</a>
-          <a class="button secondary" href="#changes">What’s new</a>
-        </div>
-        <p class="download-note">Windows 10/11 · x64 · No installer · No administrator access</p>
-      </div>
-      <div class="hero-mark" aria-hidden="true">
-        <img src="assets/icon.png" alt="" width="320" height="320">
-      </div>
-    </section>
-
-    <section class="stats" aria-label="Atlas coverage">
-      <div><strong>79</strong><span>selectable areas</span></div>
-      <div><strong>1,947</strong><span>searchable listings</span></div>
-      <div><strong>907</strong><span>creature search guides</span></div>
-      <div><strong>77</strong><span>map sheets</span></div>
-    </section>
-
-    <section id="changes" class="accuracy" aria-labelledby="changes-title">
+    <section class="hero" aria-labelledby="title">
       <div>
-        <p class="eyebrow">New in v0.4.3</p>
-        <h2 id="changes-title">Go fullscreen with F11.</h2>
+        <h1 id="title">Map overlay for <span>Project: Gorgon</span></h1>
+        <p class="lede">Look up an NPC, find a dungeon entrance, or mark a spot you want to come back to. Press F8 for a smaller map you can drag into a corner.</p>
+        <div class="hero-actions">
+          <a class="button" href="https://github.com/Deathfather/gorgon-atlas/releases/download/v0.4.3/GorgonAtlas-v0.4.3.zip">Download v0.4.3</a>
+          <a href="#changes">What’s new</a>
+        </div>
+        <p class="download-note">Free for Windows 10 and 11 (64-bit). No installer.</p>
       </div>
-      <div class="accuracy-copy">
-        <p>Choose <strong>Fullscreen</strong> to fill your monitor. Press <strong>Esc</strong> to return. The up arrow is now an <strong>On top</strong> checkbox.</p>
-        <p>Maps load in the background. Turn on <strong>Estimated pins</strong> to see coordinates for personal pins you saved earlier.</p>
-        <a href="https://github.com/Deathfather/gorgon-atlas/releases/tag/v0.4.3">Read the change notes and update instructions →</a>
-      </div>
-    </section>
-
-    <section class="preview" aria-labelledby="preview-title">
-      <div class="section-heading">
-        <p class="eyebrow">Search every area with Ctrl+F</p>
-        <h2 id="preview-title">See where to search.</h2>
-        <p>Select a creature to see where to look. A teal outline marks the suggested search area. Use the × beside the name to clear it.</p>
-      </div>
-      <figure class="app-frame">
-        <img src="assets/search-area.png" alt="Gorgon Atlas showing a suggested creature search area outlined in teal" width="1320" height="820">
+      <figure>
+        <a class="view" href="assets/search-area.png" aria-label="Open the full-size screenshot">
+          <img src="assets/search-area.png" alt="Gorgon Atlas with search results on the left and a creature’s suggested search area outlined in teal on the map" width="1320" height="820">
+        </a>
+        <figcaption><a href="assets/search-area.png">View full-size screenshot</a></figcaption>
       </figure>
     </section>
-
-    <section id="features" class="features" aria-labelledby="features-title">
-      <div class="section-heading">
-        <p class="eyebrow">Everything in reach</p>
-        <h2 id="features-title">Keep the map beside your game.</h2>
-      </div>
-      <div class="feature-grid">
-        <article>
-          <span class="feature-number">01</span>
-          <h3>Search what matters</h3>
-          <p>Find bosses, enemies, service NPCs, portals, teleports, meditation pillars, and landmarks by name or description.</p>
-        </article>
-        <article>
-          <span class="feature-number">02</span>
-          <h3>Travel between maps</h3>
-          <p>Click a travel label to open its destination. Choose a floor or layout below the map. Press Alt+Left to go back.</p>
-        </article>
-        <article>
-          <span class="feature-number">03</span>
-          <h3>Make it yours</h3>
-          <p>Save favorites, attach private notes, add personal markers, and arrange simple waypoint routes. Everything stays local.</p>
-        </article>
-        <article>
-          <span class="feature-number">04</span>
-          <h3>Control the window</h3>
-          <p>Press F8 to hide the side panels and F11 to fill the screen. Check On top to keep the atlas above your game.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="install" class="install" aria-labelledby="install-title">
-      <div class="section-heading">
-        <p class="eyebrow">Windows x64</p>
-        <h2 id="install-title">Download. Unzip. Explore.</h2>
-      </div>
-      <ol class="steps">
-        <li><span>1</span><div><h3>Download the ZIP</h3><p>Get the latest Windows build from GitHub Releases.</p></div></li>
-        <li><span>2</span><div><h3>Extract the whole folder</h3><p>Keep the Data folder and runtime files next to GorgonAtlas.exe.</p></div></li>
-        <li><span>3</span><div><h3>Open GorgonAtlas.exe</h3><p>Choose <strong>Download 77 maps</strong> if prompted. Previously downloaded maps, notes and pins carry over.</p></div></li>
-      </ol>
-      <div class="shortcut-row">
-        <span><kbd>Ctrl</kbd> + <kbd>F</kbd> search all areas</span>
-        <span><kbd>F8</kbd> minimap</span>
-        <span><kbd>F11</kbd> fullscreen</span>
-        <span><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd> minimize / restore</span>
-        <span><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>M</kbd> click-through</span>
-        <span><kbd>Ctrl</kbd> + click map to add a marker</span>
-      </div>
-    </section>
-
-    <section id="accuracy" class="accuracy" aria-labelledby="accuracy-title">
+    <section id="install" class="guide">
+      <h2>Getting started</h2>
       <div>
-        <p class="eyebrow">Location sources</p>
-        <h2 id="accuracy-title">How to read the map.</h2>
-      </div>
-      <div class="accuracy-copy">
-        <p>NPC and landmark coordinates come from Elder Game’s v492 data. Select <strong>Estimated pins</strong> to include projected positions, shown as hollow dots.</p>
-        <p>Dashed teal ovals suggest where to search using wiki directions and game quests. Gold rings highlight labels on the map. Creature spawn points can vary.</p>
-      </div>
-    </section>
-
-    <section class="faq" aria-labelledby="faq-title">
-      <div class="section-heading">
-        <p class="eyebrow">Good to know</p>
-        <h2 id="faq-title">Quick answers.</h2>
-      </div>
-      <div class="faq-grid">
-        <details>
-          <summary>Does it connect to the game?</summary>
-          <p>No. It does not attach to the game, read memory, intercept traffic, automate input, or modify the client.</p>
-        </details>
-        <details>
-          <summary>What if Windows warns about the app?</summary>
-          <p>The build is unsigned, so Windows may show a publisher warning. You can compare your ZIP with the <a href="SHA256SUMS.txt">published checksum</a>.</p>
-        </details>
-        <details>
-          <summary>What if I cannot click the overlay?</summary>
-          <p>Click the orange Unlock overlay tab or press Ctrl+Shift+M to turn click-through off.</p>
-        </details>
-        <details>
-          <summary>Where are my notes stored?</summary>
-          <p>Settings, notes, favorites, routes, and personal markers stay locally in your Windows profile.</p>
-        </details>
+        <ol>
+          <li>Extract the <a href="https://github.com/Deathfather/gorgon-atlas/releases/download/v0.4.3/GorgonAtlas-v0.4.3.zip">Windows ZIP</a> into a new folder. Open <strong>GorgonAtlas.exe</strong> from there.</li>
+          <li>If prompted, choose <strong>Download 77 maps</strong>. The atlas saves about 50 MB of maps from the Project: Gorgon Wiki. You can use them offline afterward.</li>
+          <li>Run the game in windowed or borderless mode. Check <strong>Always on top</strong> in the atlas to keep the map visible when you click back into the game.</li>
+        </ol>
+        <p class="note">Updating? Close the old copy first. Your maps, notes, pins, and routes carry over.</p>
       </div>
     </section>
-
-    <section class="final-cta">
-      <img src="assets/icon.png" alt="" width="88" height="88">
+    <section id="features" class="guide">
+      <h2>Controls</h2>
       <div>
-        <h2>Ready to map your next run?</h2>
-        <p>The download is a compiled Windows package.</p>
+        <p>Click an exit on the map to open the next area. For dungeons with multiple floors, pick a floor below the map. Scroll to zoom and drag to pan.</p>
+        <dl class="keys">
+          <div><dt><kbd>Ctrl + F</kbd></dt><dd>Search all 79 areas</dd></div>
+          <div><dt><kbd>Alt + Left</kbd></dt><dd>Go back to the previous map</dd></div>
+          <div><dt><kbd>Ctrl + click</kbd></dt><dd>Add a personal pin</dd></div>
+          <div><dt><kbd>F8</kbd></dt><dd>Hide or show the side panels</dd></div>
+          <div><dt><kbd>F11</kbd></dt><dd>Enter or leave fullscreen</dd></div>
+          <div><dt><kbd>Ctrl + Shift + G</kbd></dt><dd>Minimize or restore the atlas</dd></div>
+          <div><dt><kbd>Ctrl + Shift + M</kbd></dt><dd>Turn click-through on or off</dd></div>
+        </dl>
+        <p>With click-through on, clicks go to the game. To use the map again, click the orange <strong>Unlock overlay</strong> tab.</p>
       </div>
-      <a class="button primary" href="https://github.com/Deathfather/gorgon-atlas/releases/download/v0.4.3/GorgonAtlas-v0.4.3.zip">Download Gorgon Atlas</a>
+    </section>
+    <section id="accuracy" class="guide">
+      <h2>Map key</h2>
+      <div>
+        <dl class="legend">
+          <div><dt><i class="solid"></i>Solid dots</dt><dd>Locations matched to features on the map. NPCs can move.</dd></div>
+          <div><dt><i class="estimate"></i>Hollow dots</dt><dd>Calculated positions. Turn on <strong>Estimated pins</strong> to see them and get coordinates for your own world map pins.</dd></div>
+          <div><dt><i class="area"></i>Teal outlines</dt><dd>Places to look for a creature, based on wiki directions and quests. Spawn locations can vary.</dd></div>
+          <div><dt><i class="ring"></i>Gold rings</dt><dd>Labels printed on the map. A label can cover a whole area.</dd></div>
+        </dl>
+        <p class="note">NPC and landmark coordinates come from Elder Game’s v492 data. Select a result in the atlas to see its source.</p>
+      </div>
+    </section>
+    <section id="changes" class="guide">
+      <h2>What’s new in v0.4.3</h2>
+      <div>
+        <p>Press <strong>F11</strong> for fullscreen. Maps now load in the background. If you saved a pin with estimates turned off, you can turn them on later to see its coordinates.</p>
+        <a href="https://github.com/Deathfather/gorgon-atlas/releases/tag/v0.4.3">Full release notes</a>
+      </div>
+    </section>
+    <section class="guide">
+      <h2>Common questions</h2>
+      <div>
+        <details>
+          <summary>Does the map follow my character?</summary>
+          <p>No. You choose the area yourself. The atlas runs separately from the game and doesn’t read game memory or change game files.</p>
+        </details>
+        <details>
+          <summary>Where are my notes saved?</summary>
+          <p>Your notes, favorites, pins, routes, and settings stay in your Windows profile. The atlas doesn’t upload them.</p>
+        </details>
+        <details>
+          <summary>Why does Windows show a publisher warning?</summary>
+          <p>The app is unsigned. You can check your download against the <a href="SHA256SUMS.txt">published SHA-256 checksum</a>.</p>
+        </details>
+      </div>
     </section>
   </main>
-
   <footer>
-    <p>Gorgon Atlas is an independent fan-made reference tool. It is not affiliated with or endorsed by Elder Game, LLC.</p>
-    <div>
-      <a href="https://github.com/Deathfather/gorgon-atlas">GitHub</a>
-      <a href="THIRD_PARTY_NOTICES.md">Attribution</a>
-      <a href="MAP-CREDITS.md">Map credits</a>
-      <a href="LICENSE">MIT License</a>
-    </div>
+    <p>Gorgon Atlas is a fan project. Elder Game, LLC is not affiliated with it.</p>
+    <div><a href="https://github.com/Deathfather/gorgon-atlas/releases">Releases</a><a href="MAP-CREDITS.md">Map credits</a><a href="THIRD_PARTY_NOTICES.md">Attribution</a><a href="LICENSE">License</a></div>
   </footer>
 </body>
 </html>
